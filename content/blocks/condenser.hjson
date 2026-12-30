@@ -17,3 +17,7 @@ consumes: {
   liquid: low-pressure-steam/0.01
 }
 outputLiquid: water/0.01
+research: {
+  planet: serpulo
+  parent: conduit
+}

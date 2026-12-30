@@ -19,3 +19,7 @@ consumes: {
   liquid: steam/0.01
 }
 outputLiquid: low-pressure-steam/0.01
+research: {
+  planet: serpulo
+  parent: steam-generator
+}

@@ -21,3 +21,7 @@ consumes: {
   liquid: water/0.01
 }
 outputLiquid: steam/0.01
+research: {
+  planet: serpulo
+  parent: thorium-reactor
+}
