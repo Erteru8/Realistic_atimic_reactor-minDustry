@@ -1,0 +1,29 @@
+name:  Low Pressure Steam
+description: Boiled Worked water. Can be condensed.
+color: 6d86ac
+barColor: 6d86ac
+lightColor: 6d86ac44
+
+temperature: 0.3
+viscosity: 0.5
+heatCapacity: 0.5
+flammability: 0.0
+explosiveness: 0.0
+
+gas: true
+gasColor: 6d86acff
+coolant: false
+blockReactive: true
+incinerable: true
+moveThroughBlocks: false
+capPuddles: true
+boilPoint: 2.0
+
+effect: none
+particleEffect: none
+particleSpacing: 60.0
+vaporEffect: vapor
+canStayOn: []
+
+hidden: false
+research: water

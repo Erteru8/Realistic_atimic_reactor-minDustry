@@ -1,0 +1,6 @@
+name: 'r-a-r'
+displayName: 'Realistic Atomic Reactors'
+author: 'erteru'
+description: 'Atom enegry, but cooler then we have in game'
+version: '1.0'
+minGameVersion: '160'
